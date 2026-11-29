@@ -1,0 +1,16 @@
+# Versions used for the experiments in the paper (Python 3.12, CPU only)
+numpy==2.5.4
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+joblib==1.6.0
+bm25s==0.3.16
+PyStemmer==3.1.0
+onnxruntime==1.31.1
+transformers==5.24.0
+huggingface-hub==2.4.0
+requests==2.34.2
+matplotlib==3.11.2
+openai==3.51.0

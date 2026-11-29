@@ -1,0 +1,5 @@
+{
+  "base_url": "http://localhost:8001/v1",
+  "api_key": "EMPTY",
+  "model": "Qwen3-Embedding-8B"
+}
