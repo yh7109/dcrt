@@ -124,17 +124,6 @@ Run files and features (about 240 MB) are not tracked; steps 1, 2 and 4 recreate
 The experiments use the public BEIR collections (SciFact, NFCorpus, FiQA-2018, ArguAna, SCIDOCS, Quora,
 CQADupStack), Natural Questions with the NQ-open answers, and the models named above, each under its own licence.
 
-## Citation
-
-```bibtex
-@article{dcrt,
-  title   = {Difficulty-aware conformal ranked list truncation for retrieval-augmented generation},
-  author  = {<AUTHORS>},
-  journal = {<JOURNAL>},
-  year    = {<YEAR>}
-}
-```
-
 ## Licence
 
 MIT, see `LICENSE`.
