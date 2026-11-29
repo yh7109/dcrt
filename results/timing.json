@@ -1,0 +1,20 @@
+{
+  "fiqa/bge": {
+    "n_train": 2286,
+    "n_cal": 1714,
+    "train_and_predict_s": 32.21190349990502,
+    "calibration_ms": 22.433800157159567,
+    "inference_ms_median": 3.406750038266182,
+    "inference_ms_p95": 24.975784902926538,
+    "post_qpp_ms": 2.8309966662588217
+  },
+  "quora/bge": {
+    "n_train": 5991,
+    "n_cal": 4494,
+    "train_and_predict_s": 68.54211540007964,
+    "calibration_ms": 27.521400013938546,
+    "inference_ms_median": 3.194150049239397,
+    "inference_ms_p95": 22.248274995945394,
+    "post_qpp_ms": 4.438347332955649
+  }
+}

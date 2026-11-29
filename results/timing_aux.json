@@ -1,0 +1,14 @@
+{
+  "bge": {
+    "encode_ms_median": 8.377450052648783,
+    "search_ms_median": 1.9264000002294779,
+    "corpus_size": 57638
+  },
+  "minilm": {
+    "encode_ms_median": 5.055550020188093,
+    "search_ms_median": 1.8894498934969306,
+    "corpus_size": 57638
+  },
+  "agreement_features_ms_median": 0.23334985598921776,
+  "coherence_features_ms_median": 0.22980000358074903
+}
